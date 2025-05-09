@@ -14,7 +14,7 @@ scheduler {
 
 We now writing a job that logs a message.
 
-```
+```csharp
 public class HelloJob : Job {
     private static readonly LoggerInstance Logger = Log.GetLogger<HelloJob>(); // Configure a logger specified for the HelloJob
 
