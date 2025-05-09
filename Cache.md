@@ -1,6 +1,6 @@
 The moss sdk provides a simple persistent cache that it will be internally used for example the scheduler.
 
-When using the cache a `.cache` folder will be created. Every item of the cache will be represented by it's own file named by its key. The default cache serializes all items as the [cbor](https://de.wikipedia.org/wiki/Concise_Binary_Object_Representation) binary format. A class is cachable if it has an IShapable<T> implementation. You can use the source generator of [PolyType](https://github.com/eiriktsarpalis/PolyType).
+When using the cache a `.cache` folder will be created. Every item of the cache will be represented by it's own file named by its key. The default cache serializes all items as the [cbor](https://de.wikipedia.org/wiki/Concise_Binary_Object_Representation) binary format. A class is cachable if it has an IShapable<T> implementation. You can use the source generator of [PolyType](https://github.com/eiriktsarpalis/PolyType) by annoating your class with `[GenerateShape]`
 
 # Working with the cache
 
