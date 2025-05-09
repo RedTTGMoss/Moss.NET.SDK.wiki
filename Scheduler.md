@@ -74,6 +74,7 @@ scheduler {
 ```
 
 Now you can read those option with the `Options`-property of the job:
+```csharp
 public class HelloJob : Job {
     private static readonly LoggerInstance Logger = Log.GetLogger<HelloJob>(); // Configure a logger specified for the HelloJob
 
@@ -85,8 +86,7 @@ public class HelloJob : Job {
     public override void Run() {
         Log.Info(message);
     }
-
 }
-
+```
 
 You can see different examples of custom jobs in the [Totletheyn](https://github.com/RedTTGMoss/Moss.NET.SDK/tree/main/src/Plugins/Totletheyn/Jobs) plugin.
