@@ -1,5 +1,15 @@
 The SDK provides a flexible scheduler to do actions in a specific interval. You write your job in C# and the user of the job can configure it in the extension config (plugin.conf).
 
+The scheduler can be configured with the plugin.conf file:
+```hocon
+scheduler {
+   enabled = true
+   jobs {
+      // write here your job configurations
+   }
+}
+```
+
 ## Writing an job
 
 We now writing a job that logs a message.
