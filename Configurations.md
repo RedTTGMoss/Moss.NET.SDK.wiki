@@ -10,8 +10,17 @@ Defaults.GetDefaultValue<string>("LOG_FILE");
 
 # Custom Configurations
 
-You can get/set custom configurations with the `Config` class. Sample:
+The SDK provides two ways of configuration. You can use the moss way with a simple json like this:
 
 ```csharp
-Config.Get<string>("theme");
+var theme = MossConfig.Get<string>("theme");
 ```
+
+or you can use a custom configuration file:
+
+```csharp
+var theme = MossExtension.Instance.Config.theme
+```
+
+## Important
+Configurations can only be set the moss way with `MossConfig.Set`.
